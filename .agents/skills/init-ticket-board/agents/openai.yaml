@@ -1,0 +1,4 @@
+interface:
+  display_name: "Set Up Ticket Board"
+  short_description: "Configure a shared board for local repositories"
+  default_prompt: "Use $init-ticket-board to configure this board for my local repositories."
